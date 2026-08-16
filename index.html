@@ -1,33 +1,118 @@
-Add homepage
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>G5 Commercial Installations, LLC</title>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>G5 Commercial Installations, LLC</title>
+
+<style>
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+    color: #333;
+}
+
+header {
+    background: #1f2937;
+    color: white;
+    text-align: center;
+    padding: 60px 20px;
+}
+
+header h1 {
+    margin: 0;
+    font-size: 2.5rem;
+}
+
+header p {
+    font-size: 1.2rem;
+}
+
+section {
+    max-width: 1000px;
+    margin: auto;
+    padding: 40px 20px;
+}
+
+.services {
+    display: grid;
+    grid-template-columns: repeat(auto-fit,minmax(200px,1fr));
+    gap: 20px;
+}
+
+.card {
+    background: #f4f4f4;
+    padding: 20px;
+    border-radius: 10px;
+}
+
+.contact {
+    background: #1f2937;
+    color: white;
+    text-align: center;
+    padding: 40px 20px;
+}
+
+footer {
+    text-align: center;
+    padding: 20px;
+    background: #111827;
+    color: white;
+}
+</style>
 </head>
+
 <body>
+
+<header>
     <h1>G5 Commercial Installations, LLC</h1>
+    <p>Commercial Kitchen Equipment Installation Specialists</p>
+</header>
 
-    <h2>Commercial Kitchen Installation Specialists</h2>
-
+<section>
+    <h2>About Us</h2>
     <p>
         Professional installation services for commercial kitchens,
-        foodservice equipment, and restaurant projects.
+        restaurants, foodservice facilities, and institutional projects.
     </p>
+</section>
 
-    <h3>Services</h3>
-    <ul>
-        <li>Kitchen Equipment Installation</li>
-        <li>Restaurant Build-Out Support</li>
-        <li>Equipment Assembly</li>
-        <li>Project Coordination</li>
-    </ul>
+<section>
+    <h2>Our Services</h2>
 
-    <h3>Contact</h3>
-    <p>
-        Contact G5 Commercial Installations, LLC for project estimates
-        and installation services.
-    </p>
+    <div class="services">
+        <div class="card">
+            <h3>Equipment Installation</h3>
+            <p>Professional installation of commercial kitchen equipment.</p>
+        </div>
+
+        <div class="card">
+            <h3>Restaurant Build-Outs</h3>
+            <p>Support for new construction and renovation projects.</p>
+        </div>
+
+        <div class="card">
+            <h3>Equipment Assembly</h3>
+            <p>Assembly and setup of foodservice equipment.</p>
+        </div>
+
+        <div class="card">
+            <h3>Project Coordination</h3>
+            <p>On-site coordination and installation management.</p>
+        </div>
+    </div>
+</section>
+
+<section class="contact">
+    <h2>Contact G5 Commercial Installations</h2>
+    <p>Email: info@g5commercialinstallations.com</p>
+    <p>Request a quote for your next project.</p>
+</section>
+
+<footer>
+    © 2026 G5 Commercial Installations, LLC
+</footer>
+
 </body>
 </html>
